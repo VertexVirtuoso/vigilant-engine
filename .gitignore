@@ -1,0 +1,71 @@
+# Project management files (excluded from repo)
+CLAUDE.md
+TASKS.md
+
+# Logs and temporary files
+logs/*.log
+logs/*.txt
+*.tmp
+*.temp
+
+# Output files (contains system information)
+output/json/*.json
+output/html/*.html
+output/csv/*.csv
+output/*.txt
+output/*.xml
+
+# PowerShell temporary files
+*.ps1xml
+*.psm1
+*.psd1.bak
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# IDE and editor files
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+
+# Sensitive information files (if any)
+*secret*
+*password*
+*credential*
+*key*
+
+# Test files and sandbox
+test*.ps1
+sandbox/
+temp/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Local configuration overrides
+config.local.*
+settings.local.*
+
+# Node modules if any web components are added later
+node_modules/
+package-lock.json
+
+# Python cache files if any Python tools are added
+__pycache__/
+*.pyc
+*.pyo
